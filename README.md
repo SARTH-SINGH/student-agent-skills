@@ -33,3 +33,12 @@ Add `skills/<name>/SKILL.md` with `name` and `description` frontmatter and the `
 ## License
 
 [MIT](LICENSE)
+
+## Feedback welcome
+Try a skill, open an issue with what worked or broke, or suggest the next skill to add. Honest feedback is more useful than a star — but a star helps other students find it.
+
+## More projects
+- [Student Agent Skills](https://github.com/existsrarely/student-agent-skills) — five plain-text agent skills for students: DSA tutor, notes maker, resume checker, LinkedIn post and GitHub README writers (MIT).
+- [Ask First — safe shopping agent](https://github.com/existsrarely/safe-shop-agent) — compares sample listings and stops for approval before any payment step (demo only, no payment code).
+- [AgentDesk AI](https://github.com/existsrarely/agentdesk-ai) — visual AI-agent workflow builder that runs locally, demo mode needs no API key.
+- [Delivia](https://github.com/existsrarely/Delivia) — route-matched food delivery prototype for highway travellers, hand-off only at safe pull-over points (SIH 2026, Team VisionX).
