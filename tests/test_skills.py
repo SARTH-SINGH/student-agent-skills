@@ -43,8 +43,14 @@ class SkillTests(unittest.TestCase):
 
     def test_readme_links_resolve(self):
         links = re.findall(r"\]\(([^)#]+)\)", read(ROOT / "README.md"))
-        self.assertTrue(links)
-        for link in links:
+        # Only relative links point at files in this repo; external
+        # (http/https/mailto) links cannot be checked on disk.
+        local_links = [
+            link for link in links
+            if not link.startswith(("http://", "https://", "mailto:"))
+        ]
+        self.assertTrue(local_links)
+        for link in local_links:
             with self.subTest(link=link):
                 self.assertTrue((ROOT / link).is_file())
 
