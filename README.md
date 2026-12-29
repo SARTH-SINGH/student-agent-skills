@@ -2,6 +2,8 @@
 
 Five small, plain-text skills that help students study and share their work with an AI agent.
 
+> **Try it:** copy a skill from `skills/` into your agent and run its example. **Fork** this repo to customise the skills for your subjects or placement prep. If it is genuinely useful, a **star** helps other students find it.
+
 | Skill | What it does |
 | --- | --- |
 | [dsa-tutor](skills/dsa-tutor/SKILL.md) | Hint-first help with data structures and algorithms |
