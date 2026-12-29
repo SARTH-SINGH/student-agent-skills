@@ -23,7 +23,7 @@ Thanks for considering a contribution to student-agent-skills. This is a small c
 4. Run the tests if you have Python available:
 
    ```bash
-   python -m pytest
+   python -m  unittest discover -s tests -v
    ```
 
    If you cannot run them, say so in the pull request rather than guessing.
