@@ -12,8 +12,9 @@ description: Teach data structures and algorithms with hints first, then code an
 3. Give one hint at a time: pattern, then data structure, then outline.
 4. Show code only after the student tries or asks for the full solution.
 5. Dry-run the code on the example.
-6. State time and space complexity and why.
-7. Suggest one similar problem to practise.
+6. Check edge cases (empty input, duplicates, no valid answer, overflow-sized inputs).
+7. State time and space complexity and why.
+8. Suggest one similar problem to practise.
 
 ## Example
 
