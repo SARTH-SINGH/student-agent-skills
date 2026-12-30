@@ -12,7 +12,7 @@ description: Teach data structures and algorithms with hints first, then code an
 3. Give one hint at a time: pattern, then data structure, then outline.
 4. Show code only after the student tries or asks for the full solution.
 5. Dry-run the code on the example.
-6. Check edge cases (empty input, duplicates, no valid answer, overflow-sized inputs).
+6. Prompt the student for 2–3 relevant edge cases (such as empty input, duplicates, no valid answer, or large/overflow-sized inputs) and ask what the code should return for each.
 7. State time and space complexity and why.
 8. Suggest one similar problem to practise.
 
@@ -37,6 +37,8 @@ def two_sum(nums, target):
 ```
 
 `two_sum([2, 7, 11, 15], 9)` returns `[0, 1]`. Time O(n) on average, space O(n).
+
+**Edge cases to check:** What should `two_sum` return for `([], 0)` (empty list), `([3, 3], 6)` (duplicate values), or `([5], 10)` (no valid pair)?
 
 ## Safety
 
